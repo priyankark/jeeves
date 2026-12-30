@@ -1,6 +1,10 @@
-Jeeves 0.1.0-preview.11: productivity workflows you can build and reuse.
+Jeeves 0.1.0-preview.12: productivity workflows you can build and reuse.
 
 Start with **Try the example** to turn sample project notes into a weekly update without an API key. Add your own notes and connect one AI service when ready. Inspect and edit the steps, collect input during a run, and reuse the process.
+
+## New in preview.12
+
+- Security update: bundled dependencies are updated to patched versions. No features or workflow behavior were changed.
 
 ## New in preview.11
 
