@@ -28,15 +28,15 @@ Jeeves lets you keep that routine as a workflow you can see and change.
 
 ## Get Jeeves on your desktop
 
-No Node.js, terminal, or Jeeves account needed. Choose your system from the [preview.11 release](https://github.com/priyankark/jeeves/releases/tag/v0.1.0-preview.11):
+No Node.js, terminal, or Jeeves account needed. Choose your system from the [preview.12 release](https://github.com/priyankark/jeeves/releases/tag/v0.1.0-preview.12):
 
 | Your computer                 | Download                                                                                                                            | Install                                   |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| Mac, Apple Silicon (M-series) | [Apple Silicon DMG](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.11/Jeeves-0.1.0-preview.11-mac-arm64.dmg) | Open the DMG, drag Jeeves to Applications |
-| Mac, Intel                    | [Intel DMG](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.11/Jeeves-0.1.0-preview.11-mac-x64.dmg)           | Open the DMG, drag Jeeves to Applications |
-| Windows, x64                  | [Windows installer](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.11/Jeeves-0.1.0-preview.11-win-x64.exe)   | Run the installer, then open Jeeves       |
-| Linux, Debian/Ubuntu x64      | [Debian package](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.11/Jeeves-0.1.0-preview.11-linux-amd64.deb)  | Install with your package manager         |
-| Linux, x64 portable           | [AppImage](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.11/Jeeves-0.1.0-preview.11-linux-x86_64.AppImage)  | Make executable, then open                |
+| Mac, Apple Silicon (M-series) | [Apple Silicon DMG](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.12/Jeeves-0.1.0-preview.12-mac-arm64.dmg) | Open the DMG, drag Jeeves to Applications |
+| Mac, Intel                    | [Intel DMG](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.12/Jeeves-0.1.0-preview.12-mac-x64.dmg)           | Open the DMG, drag Jeeves to Applications |
+| Windows, x64                  | [Windows installer](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.12/Jeeves-0.1.0-preview.12-win-x64.exe)   | Run the installer, then open Jeeves       |
+| Linux, Debian/Ubuntu x64      | [Debian package](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.12/Jeeves-0.1.0-preview.12-linux-amd64.deb)  | Install with your package manager         |
+| Linux, x64 portable           | [AppImage](https://github.com/priyankark/jeeves/releases/download/v0.1.0-preview.12/Jeeves-0.1.0-preview.12-linux-x86_64.AppImage)  | Make executable, then open                |
 
 This is an early preview. Mac downloads are signed and notarized by Apple. Windows installers are unsigned and may show a security warning. [Installation help, checksums, and first-run instructions](docs/QUICKSTART.md).
 

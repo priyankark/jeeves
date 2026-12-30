@@ -4,7 +4,7 @@ Let us get something done before anyone asks you for an API key.
 
 ## Install the desktop app
 
-Choose your system on the [GitHub releases page](https://github.com/priyankark/jeeves/releases). The current preview is **0.1.0-preview.11**. Desktop users do not need Node.js or npm.
+Choose your system on the [GitHub releases page](https://github.com/priyankark/jeeves/releases). The current preview is **0.1.0-preview.12**. Desktop users do not need Node.js or npm.
 
 ### Mac
 
@@ -23,14 +23,14 @@ Download the `win-x64.exe` installer, run it, choose the install location, and o
 For Debian or Ubuntu x64, download the `.deb` and install it with your package manager. For example, from the download folder:
 
 ```sh
-sudo apt install ./Jeeves-0.1.0-preview.11-linux-amd64.deb
+sudo apt install ./Jeeves-0.1.0-preview.12-linux-amd64.deb
 ```
 
 For other x64 Linux desktops, download the AppImage, make it executable, and open it:
 
 ```sh
-chmod +x Jeeves-0.1.0-preview.11-linux-x86_64.AppImage
-./Jeeves-0.1.0-preview.11-linux-x86_64.AppImage
+chmod +x Jeeves-0.1.0-preview.12-linux-x86_64.AppImage
+./Jeeves-0.1.0-preview.12-linux-x86_64.AppImage
 ```
 
 Some systems require FUSE support for AppImages. Use the Debian package on a supported distribution if that is simpler. An ARM Linux or Windows ARM build is not provided in this preview.
